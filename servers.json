@@ -1,12 +1,3 @@
 [
-  {
-    "serverId": 1,
-    "ip": "5.182.4.101",
-    "port": "6345",
-    "serverName": "Cross RP",
-    "onlinePlayers": 0,
-    "maxPlayers": 500,
-    "isAvailable": true,
-    "description": "Cross RP — первый сервер"
-  }
+  {"color": "#FF9800", "dopname": "", "name": "Cross RP", "online": 0, "maxonline": 1000, "action": false, "lock": false}
 ]
